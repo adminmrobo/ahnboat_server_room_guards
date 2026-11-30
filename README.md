@@ -12,7 +12,7 @@
 
 # 서버실 지킴이 (Server Room Guards)
 
-ahnboat.xyz 서버실(Reon Ahn's Lab Server)을 지키는 조수 **하루**와 인턴 **시아(No.005)**·**모아(No.006)**의 픽셀아트 루프 영상 모음입니다.
+ahnboat.xyz 서버실(AHNBOAT LAB Server)을 지키는 조수 **하루**와 인턴 **시아(No.005)**·**모아(No.006)**의 픽셀아트 루프 영상 모음입니다.
 
 - 미리보기: https://adminmrobo.github.io/ahnboat_server_room_guards/
 - 캐릭터 원본: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -76,7 +76,7 @@ ahnboat.xyz 서버실(Reon Ahn's Lab Server)을 지키는 조수 **하루**와 �
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -140,7 +140,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -204,7 +204,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -268,7 +268,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -332,7 +332,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -396,7 +396,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -466,7 +466,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -530,7 +530,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -594,7 +594,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -658,7 +658,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -722,7 +722,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -786,7 +786,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -850,7 +850,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -920,7 +920,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -984,7 +984,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1048,7 +1048,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1112,7 +1112,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1176,7 +1176,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1240,7 +1240,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1304,7 +1304,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1374,7 +1374,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1438,7 +1438,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1502,7 +1502,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1566,7 +1566,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1630,7 +1630,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1694,7 +1694,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1758,7 +1758,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1828,7 +1828,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1892,7 +1892,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -1956,7 +1956,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2020,7 +2020,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2084,7 +2084,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2148,7 +2148,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2212,7 +2212,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2282,7 +2282,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2346,7 +2346,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2410,7 +2410,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2474,7 +2474,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2538,7 +2538,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2602,7 +2602,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2666,7 +2666,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2736,7 +2736,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2800,7 +2800,7 @@ Viết bởi Ahn Sangsun (Giám đốc điều hành M-Robo)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of the assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.en.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2864,7 +2864,7 @@ Text · Ahn Sangsun (CEO, M-Robo Inc.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.zh.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2928,7 +2928,7 @@ Text · Ahn Sangsun (CEO, M-Robo Co., Ltd.)
 
 # Server Room Guards
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (Reon Ahn's Lab Server) at ahnboat.xyz.
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the server room (AHNBOAT LAB Server) at ahnboat.xyz.
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ja.html
 - Character source: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -2992,7 +2992,7 @@ Written by Ahn Sangsun (M-Robo Co., Ltd. CEO)
 
 # Server Room Guardians
 
-A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (Reon Ahn's Lab Server).
+A collection of pixel-art loop videos of assistant **Haru** and interns **Sia (No.005)** and **Moa (No.006)**, who guard the ahnboat.xyz server room (AHNBOAT LAB Server).
 
 - Preview: https://adminmrobo.github.io/ahnboat_server_room_guards/index.uz.html
 - Original characters: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -3056,7 +3056,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Хранители серверной (Server Room Guards)
 
-Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (Reon Ahn's Lab Server).
+Набор пиксельных луп-видео о ассистентке **Хару** и стажёрках **Сие (№005)** и **Моа (№006)**, которые охраняют серверную ahnboat.xyz (AHNBOAT LAB Server).
 
 - Предпросмотр: https://adminmrobo.github.io/ahnboat_server_room_guards/index.ru.html
 - Исходные персонажи: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
@@ -3120,7 +3120,7 @@ Text · Ahn Sangsun (M-Robo CEO)
 
 # Server Room Guardians (Người gác phòng máy chủ)
 
-Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (Reon Ahn's Lab Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
+Bộ sưu tập video vòng lặp pixel-art về **Haru**, trợ lý giữ phòng máy chủ ahnboat.xyz (AHNBOAT LAB Server), cùng thực tập sinh **Sia (No.005)** và **Moa (No.006)**.
 
 - Xem trước: https://adminmrobo.github.io/ahnboat_server_room_guards/index.vi.html
 - Nhân vật gốc: [fruitfly-lab-expressions](https://github.com/adminmrobo/fruitfly-lab-expressions)
